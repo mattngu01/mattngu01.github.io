@@ -34,7 +34,8 @@
 
   }
 
-  *:target {
+  // highlight the jump target, except for footnotes and their back-references
+  *:target:not([id^="fn:"]):not([id^="fnref:"]) {
     background: $--highlight;
     color: $--primary-text-color;
    }
