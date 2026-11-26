@@ -52,7 +52,9 @@
   figcaption { color: $--secondary-text-color; }
 
   blockquote {
-    border: thin solid $--primary-text-color;
+    border: none;
+    border-left: 4px solid $--secondary-text-color;
+    background: color-mix(in srgb, $--bg-color 92%, $--primary-text-color);
   }
 }
 
@@ -141,6 +143,8 @@ code.has-jax {
 
 blockquote {
   padding: 1rem;
+  margin-left: 0;
+  margin-right: 0;
 
   p { margin: 0; }
 }
